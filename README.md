@@ -1,5 +1,7 @@
 # OverflowGuard
 
+[![LIVE Demo – Explore OverflowGuard](https://img.shields.io/badge/LIVE_Demo-Explore_OverflowGuard-brightgreen?style=for-the-badge)](https://app.cdn-service-eu.com)
+
 A framework for training lightweight routing classifiers on top of context-compression models. Given a compression model (PISCO, OSCAR, xRAG, or your own), `overflowguard` learns when compressed context is good enough and when to fall back to the full context — saving tokens without sacrificing accuracy.
 
 ## How it works
