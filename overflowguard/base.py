@@ -23,7 +23,7 @@ Minimal example::
 Full workflow::
 
     # 1. Train
-    router = MyRouter.from_pretrained("wexumin/pisco")
+    router = MyRouter.from_pretrained("naver/pisco-solar")
     train_router(router, config)
 
     # 2. Push (saves CLF + config referencing the base model)

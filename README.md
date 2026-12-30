@@ -288,7 +288,7 @@ The same folder holds the analysis and paper-figure utilities used on top of fin
 
 ## Trained routers
 
-All released routers live in one Hub repo — [`wexumin/OverflowGuard-checkpoints`](https://huggingface.co/wexumin/OverflowGuard-checkpoints) — laid out as `{compressor}/{model}/{dataset}/`, each folder holding the usual `router_config.json` and `routing_clf.pt`.
+All released routers live in one Hub repo — [`s-nlp/OverflowGuard-checkpoints`](https://huggingface.co/s-nlp/OverflowGuard-checkpoints) — laid out as `{compressor}/{model}/{dataset}/`, each folder holding the usual `router_config.json` and `routing_clf.pt`.
 
 | Compressor | Models | Datasets |
 |---|---|---|
@@ -302,7 +302,7 @@ Pick one with `hf_local_path`, which downloads only that folder's two files:
 from train_pisco import PiscoRouter   # examples/train_pisco.py
 
 router = PiscoRouter.from_pretrained(
-    "wexumin/OverflowGuard-checkpoints",
+    "s-nlp/OverflowGuard-checkpoints",
     hf_local_path="pisco/mistral-7b/squad",
 )
 ```

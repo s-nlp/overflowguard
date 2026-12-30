@@ -70,7 +70,7 @@ OG_USE_REAL=1 streamlit run app.py
 
 This loads the trained routers from the Hub via `routers.py`, which defines the `OverflowRouter` subclasses (`PiscoRouter`, `OscarRouter`, `XragRouter`). Which checkpoint each model loads is set by `MODEL_PATH` in `app.py`.
 
-The released routers all live in one repo, [`wexumin/OverflowGuard-checkpoints`](https://huggingface.co/wexumin/OverflowGuard-checkpoints), under `{compressor}/{model}/{dataset}/`. The demo's presets and batch data were produced with the `mistral-7b` / `squad` checkpoints, so those are the matching entries:
+The released routers all live in one repo, [`s-nlp/OverflowGuard-checkpoints`](https://huggingface.co/s-nlp/OverflowGuard-checkpoints), under `{compressor}/{model}/{dataset}/`. The demo's presets and batch data were produced with the `mistral-7b` / `squad` checkpoints, so those are the matching entries:
 
 ```python
 MODEL_PATH = {

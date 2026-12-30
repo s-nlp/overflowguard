@@ -255,7 +255,7 @@ if __name__ == "__main__":
         push_to_hub=False,
         collect_batch_size=32,
         skip_full_wrong=False,
-        hub_repo_id="wexumin/oscar-7b-router",
+        hub_repo_id="your-username/oscar-7b-router",
     )
     from overflowguard import llm_judge
 

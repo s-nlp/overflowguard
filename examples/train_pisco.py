@@ -251,7 +251,7 @@ if __name__ == "__main__":
         collect_batch_size=32,
         push_to_hub=False,
         skip_full_wrong=False,
-        hub_repo_id="wexumin/pisco-7b-router",
+        hub_repo_id="your-username/pisco-7b-router",
     )
 
     from overflowguard import llm_judge

@@ -331,7 +331,7 @@ if __name__ == "__main__":
         collect_batch_size=32,
         skip_full_wrong=False,
         push_to_hub=False,
-        hub_repo_id="wexumin/xrag-7b-router",
+        hub_repo_id="your-username/xrag-7b-router",
     )
 
     # Phase 1: precompute SFR embeddings per stage (retriever on GPU, then off)
